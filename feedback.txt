@@ -1,0 +1,3 @@
+F001|Aung Min|Chicken Rice|5|Very tasty and fresh
+F002|Su Su|Fried Noodles|2|Too salty
+F003|Nandar|Chicken Rice|4|Good portion
