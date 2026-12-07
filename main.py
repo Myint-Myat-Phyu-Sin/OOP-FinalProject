@@ -100,6 +100,9 @@ class FeedbackSystem:
             print("No matching feedback.")
 
     def show_average(self):
+        # Display the total number of feedback records
+        print(f"Number of feedback records: {len(self.feedback_list)}")
+
         if not self.feedback_list:
             print("No feedback yet: average not available.")
             return
