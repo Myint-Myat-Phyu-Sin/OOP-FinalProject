@@ -43,14 +43,16 @@ class FeedbackSystem:
                 file.write(f"{feedback.feedback_id}|{feedback.student_name}|"
                            f"{feedback.food_name}|{feedback.rating}|{feedback.comment}\n")
 
-    def ask_text(self, prompt):
+    @staticmethod  # added static to ask_text and ask_rating method because self is never used
+    def ask_text(prompt):
         while True:
             value = input(prompt).strip()
             if value and "|" not in value:
                 return value
             print("Please enter non-empty text without |.")
 
-    def ask_rating(self):
+    @staticmethod
+    def ask_rating():
         while True:
             try:
                 rating = int(input("Rating (1 to 5): "))
@@ -87,15 +89,19 @@ class FeedbackSystem:
         if not found:
             print("No feedback for that food item.")
 
-    def view_rating_group(self, group):
+    def view_rating_group(self, group: str): #added str to let PyCharm know group is string
         found = False
+        positive_count=0
         for feedback in self.feedback_list:
             if group == "positive" and feedback.rating >= 4:
                 feedback.display()
                 found = True
+                positive_count += 1
             elif group == "low" and feedback.rating <= 2:
                 feedback.display()
                 found = True
+        if group == "positive":
+            print(f"Positive feedback count: {positive_count}")
         if not found:
             print("No matching feedback.")
 
