@@ -92,6 +92,7 @@ class FeedbackSystem:
     def view_rating_group(self, group: str): #added str to let PyCharm know group is string
         found = False
         positive_count=0
+        low_count = 0
         for feedback in self.feedback_list:
             if group == "positive" and feedback.rating >= 4:
                 feedback.display()
@@ -100,10 +101,13 @@ class FeedbackSystem:
             elif group == "low" and feedback.rating <= 2:
                 feedback.display()
                 found = True
+                low_count += 1
         if group == "positive":
             print(f"Positive feedback count: {positive_count}")
         if not found:
             print("No matching feedback.")
+        if group == "low":
+            print(f"Total low-rated feedback: {low_count}")
 
     def show_average(self):
         # Display the total number of feedback records
