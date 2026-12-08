@@ -32,3 +32,16 @@ The lecturer provides the complete working application. Your group must **unders
 
 ## Important
 Do not add UML, a database, new classes, external libraries, or a GUI. Preserve the original features. The code includes beginner-friendly comments to help you study.
+
+
+## Individual Code Modifications
+
+Each group member completed one individual code modification to improve the original Food Feedback System.
+
+### Student A - Display Total Feedback Records
+
+Student A modified the `show_average()` method in the `FeedbackSystem` class. A print statement using `len(self.feedback_list)` was added to display the total number of feedback records.
+
+The `len()` function counts how many feedback records are stored in the `feedback_list`. The feedback count is displayed before checking whether the list is empty. This allows the application to display zero when there are no feedback records, instead of skipping the count.
+
+With this modification, users can see how many feedback records have been submitted as well as the overall average rating. It makes the average rating section more informative.
