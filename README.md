@@ -45,3 +45,11 @@ Student A modified the `show_average()` method in the `FeedbackSystem` class. A 
 The `len()` function counts how many feedback records are stored in the `feedback_list`. The feedback count is displayed before checking whether the list is empty. This allows the application to display zero when there are no feedback records, instead of skipping the count.
 
 With this modification, users can see how many feedback records have been submitted as well as the overall average rating. It makes the average rating section more informative.
+
+### Student B - Count Positive Feedback and Improve Code Readability
+
+Student B modified the `view_rating_group()` method in the `FeedbackSystem` class. A variable named `positive_count` was added to count feedback records with a rating of 4 or 5. Whenever positive feedback is found, the count increases by one. After displaying the feedback records, the system prints the total number of positive feedback records.
+
+This modification allows users to see how many positive feedback records have been submitted, making the feedback summary more informative.
+
+Student B also made some code improvements to address PyCharm warnings. The `@staticmethod` decorator was added to the `ask_text()` and `ask_rating()` methods because they do not use the `self` parameter or access instance attributes. The `group: str` type hint was also added to the `view_rating_group()` method to indicate that the `group` parameter should be a string. These changes improve code readability and help PyCharm understand the intended use of the methods and parameters.
