@@ -53,3 +53,18 @@ Student B modified the `view_rating_group()` method in the `FeedbackSystem` clas
 This modification allows users to see how many positive feedback records have been submitted, making the feedback summary more informative.
 
 Student B also made some code improvements to address PyCharm warnings. The `@staticmethod` decorator was added to the `ask_text()` and `ask_rating()` methods because they do not use the `self` parameter or access instance attributes. The `group: str` type hint was also added to the `view_rating_group()` method to indicate that the `group` parameter should be a string. These changes improve code readability and help PyCharm understand the intended use of the methods and parameters.
+
+## Student C - Low-Rated Feedback Count
+
+### Modification
+I modified the view_rating_group() method to count and display the total number of low-rated feedback records.
+
+- Initialize low_count to 0.
+- Check for feedback with ratings of 1 or 2.
+- Increase low_count by 1 for each matching record.
+- Display the total count when option 5 is selected.
+
+This modification helps users quickly identify the number of low-rated food reviews.
+
+### Testing
+Run the program, select option 5, and verify that the displayed count matches the number of low-rated feedback records.
